@@ -24,5 +24,8 @@ class car extends abstra
 
 class abc
 {
-	
+	void feature()
+	{
+		
+	}
 }
