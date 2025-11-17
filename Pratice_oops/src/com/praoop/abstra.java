@@ -26,6 +26,10 @@ class abc
 {
 	void feature()
 	{
+
 		System.out.print("ok");
+
+		System.out.print("not ok");
+
 	}
 }
